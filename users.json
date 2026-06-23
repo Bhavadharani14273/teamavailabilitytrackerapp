@@ -1,0 +1,22 @@
+[
+    {
+        "id": 1,
+        "name": "Bhavadharani",
+        "available": true
+    },
+    {
+        "id": 2,
+        "name": "santhoshh",
+        "available": true
+    },
+    {
+        "id": 3,
+        "name": "Priya",
+        "available": true
+    },
+    {
+        "id": 4,
+        "name": "srikanth",
+        "available": true
+    }
+]
